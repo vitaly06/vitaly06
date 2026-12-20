@@ -29,7 +29,6 @@ Currently focused on clean architecture, PostgreSQL performance, Redis caching, 
 | [**url-shortener-rest-api**](https://github.com/vitaly06/url-shortener-rest-api) | URL shortener with JWT auth (HttpOnly cookies + Redis rotation), redirects & click analytics | `Go` `Fiber` `PostgreSQL` `Redis` |
 | [**task-manager-rest-api**](https://github.com/vitaly06/task-manager-rest-api) | Backend REST API for task and workflow management | `Go` `PostgreSQL` |
 | [**med-vito-rest-api**](https://github.com/vitaly06/med-vito-rest-api) | REST API backend for a medical service platform | `Go` `PostgreSQL` |
-| [**geo-weather-bot**](https://github.com/vitaly06/geo-weather-bot) | Telegram bot delivering weather forecasts by user geolocation | `Go` `Telegram API` |
 | [**ai-vk-rest-api**](https://github.com/vitaly06/ai-vk-rest-api) | Backend service integrating AI capabilities with VK API | `Go` `REST API` |
 | [**benty-rest-api**](https://github.com/vitaly06/benty-rest-api) | Backend REST API written in TypeScript | `TypeScript` `NestJS` |
 
